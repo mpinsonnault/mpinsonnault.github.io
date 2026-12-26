@@ -1,0 +1,63 @@
+# Exposés, communs aux pages française et anglaise. Ils sont regroupés par année, la plus récente en premier.
+# Dans une même année, ils s'affichent dans l'ordre de ce fichier.
+# Champs facultatifs : date (AAAA-MM-JJ), place_fr, place_en, url (page de l'événement), slides, video.
+# event peut être remplacé par event_fr et event_en si le nom diffère selon la langue.
+# Garder les apostrophes simples autour du texte. Une apostrophe dans le texte se double : l''espace.
+
+- title: 'Representation stability for symplectomorphism groups of blow-ups of monotone rational surfaces'
+  year: 2026
+  event_fr: 'Réunion d''hiver de la Société mathématique du Canada (SMC)'
+  event_en: 'Canadian Mathematical Society (CMS) Winter Meeting'
+  place_fr: 'Montréal'
+  place_en: 'Montréal'
+  url: 'https://www2.cms.math.ca/Events/winter26/abs/sga'
+
+- title: 'Rigidity of Symplectic Ball Embeddings: A Geometric Problem in Search of a Physical Meaning'
+  year: 2026
+  event_fr: 'Réunion d''été de la Société mathématique du Canada (SMC)'
+  event_en: 'Canadian Mathematical Society (CMS) Summer Meeting'
+  place_fr: 'Saint John, Nouveau-Brunswick'
+  place_en: 'Saint John, New Brunswick'
+  url: 'https://www2.cms.math.ca/Events/summer26/abs/gq'
+
+- title: 'Symplectic balls in $\mathbb{C}\mathrm{P}^2$, configuration spaces, and root systems'
+  year: 2025
+  event: 'ULB Geometry Seminar'
+  place_fr: 'Université libre de Bruxelles'
+  place_en: 'Université libre de Bruxelles'
+
+- title: 'Embeddings of more than 8 symplectic balls in $\mathbb{C}\mathrm{P}^2$'
+  year: 2025
+  event: 'Geometria em Lisboa'
+  place_fr: 'Lisbonne'
+  place_en: 'Lisbon'
+
+- title: 'Embeddings of symplectic balls and configuration spaces'
+  year: 2024
+  event: 'Topology Seminar'
+  place_fr: 'University of Aberdeen'
+  place_en: 'University of Aberdeen'
+
+- title: 'Embeddings of symplectic balls and configuration spaces'
+  year: 2023
+  event: 'Differential Geometry and Symplectic Topology Seminar'
+  place_fr: 'University of Minnesota, Minneapolis'
+  place_en: 'University of Minnesota, Minneapolis'
+
+- title: 'Embeddings of symplectic balls in $\mathbb{C}\mathrm{P}^2$ and configuration spaces'
+  year: 2023
+  event: 'Geometria em Lisboa'
+  place_fr: 'Instituto Superior Técnico, Lisbonne'
+  place_en: 'Instituto Superior Técnico, Lisbon'
+
+- title: 'Embeddings of symplectic balls in $\mathbb{C}\mathrm{P}^2$ and configuration spaces'
+  year: 2023
+  event: 'Birationality in complex and symplectic geometries'
+  place_fr: 'CRM-CIRGET, Montréal'
+  place_en: 'CRM-CIRGET, Montréal'
+
+- title: 'Embeddings of symplectic balls and configuration spaces'
+  year: 2023
+  event: 'CRM Symplectic Seminar'
+  place_fr: 'Centre de recherches mathématiques, Montréal'
+  place_en: 'Centre de recherches mathématiques, Montréal'

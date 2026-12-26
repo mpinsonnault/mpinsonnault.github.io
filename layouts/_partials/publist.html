@@ -1,0 +1,13 @@
+<section class="pubs">
+  <h2>{{ .heading }}</h2>
+  <ul>
+    {{ range .items }}
+    <li>
+      <p class="title">{{ .title }}</p>
+      <p class="authors">{{ delimit .authors ", " }}</p>
+      <p class="venue">{{ with .venue }}<span>{{ . }}</span> {{ end }}{{ with .doi }}<a href="https://doi.org/{{ . }}">DOI</a> {{ end }}{{ with .arxiv }}<a href="https://arxiv.org/abs/{{ . }}">arXiv</a>{{ end }}</p>
+      {{ with .abstract }}<details><summary>{{ T "abstract" }}</summary><p>{{ . }}</p></details>{{ end }}
+    </li>
+    {{ end }}
+  </ul>
+</section>

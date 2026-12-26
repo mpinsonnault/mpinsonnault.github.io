@@ -1,0 +1,6 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<p class="date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></p>
+{{ .Content }}
+{{ with .Parent }}<p><a href="{{ .RelPermalink }}">{{ T "all_notes" }}</a></p>{{ end }}
+{{ end }}

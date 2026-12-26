@@ -1,0 +1,12 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+{{ with hugo.Data.talks }}<p class="jump"><a href="#talks">{{ T "jump_talks" }}</a></p>{{ end }}
+{{ $pubs := hugo.Data.publications }}
+{{ with $pubs.in_preparation }}{{ partial "publist.html" (dict "heading" (T "in_preparation") "items" .) }}{{ end }}
+{{ with $pubs.preprints }}{{ partial "publist.html" (dict "heading" (T "preprints") "items" .) }}{{ end }}
+{{ $years := slice }}
+{{ range $pubs.published }}{{ $years = $years | append .year }}{{ end }}
+{{ range sort (uniq $years) "value" "desc" }}{{ partial "publist.html" (dict "heading" . "items" (where $pubs.published "year" .)) }}{{ end }}
+{{ partial "talklist.html" . }}
+{{ end }}

@@ -1,0 +1,11 @@
+{{ $lang := .Page.Language.Lang }}
+{{ range $key := slice "current" "former" "undergraduate" }}
+{{ with index hugo.Data.students $key }}
+<h2>{{ T (printf "students_%s" $key) }}</h2>
+<ul class="people">
+  {{ range . }}
+  <li>{{ if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }} <span>{{ T (printf "degree_%s" (lower .degree)) }}{{ with .start }}, {{ if eq $key "current" }}{{ T "since" }} {{ end }}{{ . }}{{ end }}{{ if .end }}{{ if .start }}–{{ else }}, {{ end }}{{ .end }}{{ end }}{{ if .cosupervised }}, {{ T "cosupervised" }}{{ end }}{{ with index . (printf "topic_%s" $lang) }}<br>{{ . }}{{ end }}{{ with .thesis }}<br>{{ T "thesis" }}<cite lang="en">{{ . }}</cite>{{ end }}</span></li>
+  {{ end }}
+</ul>
+{{ end }}
+{{ end }}

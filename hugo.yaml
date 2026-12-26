@@ -1,0 +1,45 @@
+baseURL: https://mpinsonnault.github.io/
+title: Martin Pinsonnault
+copyright: © 2026 Martin Pinsonnault
+
+# ── Langues et menus ────────────────────────────────────────────────
+defaultContentLanguage: en
+languages:
+  en:
+    locale: en-CA
+    label: English
+    weight: 1
+    menus:
+      main:
+        - { name: Research,     pageRef: /research,     weight: 1 }
+        - { name: Publications and talks, pageRef: /publications, weight: 2 }
+        - { name: Teaching,     pageRef: /teaching,     weight: 3 }
+        # - { name: Notes,        pageRef: /notes,        weight: 4 }   # à activer avec la première note
+  fr:
+    locale: fr-CA
+    label: Français
+    weight: 2
+    menus:
+      main:
+        - { name: Recherche,    pageRef: /research,     weight: 1 }
+        - { name: Publications et exposés, pageRef: /publications, weight: 2 }
+        - { name: Enseignement, pageRef: /teaching,     weight: 3 }
+        # - { name: Notes,        pageRef: /notes,        weight: 4 }   # à activer avec la première note
+
+# ── Liens de la page d'accueil ──────────────────────────────────────
+params:
+  links:
+    - { name: GitHub,         url: "https://github.com/mpinsonnault" }
+    - { name: Google Scholar, url: "https://scholar.google.com/citations?user=5RDKRhkAAAAJ&hl=en" }
+    - { name: ORCID,          url: "https://orcid.org/0000-0003-2313-3378" }
+
+# ── Réglages techniques (rarement modifiés) ─────────────────────────
+disableKinds: [taxonomy, term]
+markup:
+  goldmark:
+    extensions:
+      passthrough:            # laisse les formules intactes pour MathJax
+        enable: true
+        delimiters:
+          block:  [['$$', '$$'], ['\[', '\]']]
+          inline: [['$', '$'], ['\(', '\)']]

@@ -1,2 +1,12 @@
-_site/
+# Fichiers générés
+public/
+resources/
+.hugo_build.lock
+.DS_Store
 
+# Restent sur le Mac : le dépôt GitHub est public
+/Archive/
+/*.pdf
+/*.docx
+/content/supervision.*.md
+/content/talks.*.md

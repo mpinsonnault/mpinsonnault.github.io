@@ -1,0 +1,19 @@
+{{ with hugo.Data.talks }}<h2 id="talks">{{ T "talks" }}</h2>{{ end }}
+{{ $place := printf "place_%s" .Language.Lang }}
+{{ $event := printf "event_%s" .Language.Lang }}
+{{ $years := slice }}
+{{ range hugo.Data.talks }}{{ $years = $years | append .year }}{{ end }}
+{{ range $year := sort (uniq $years) "value" "desc" }}
+<section class="pubs">
+  <h3>{{ $year }}</h3>
+  <ul>
+    {{ range where hugo.Data.talks "year" $year }}
+    <li>
+      <p class="title">{{ .title }}</p>
+      {{ $name := or (index . $event) .event }}<p>{{ if .url }}<a href="{{ .url }}">{{ $name }}</a>{{ else }}{{ $name }}{{ end }}{{ with index . $place }}, {{ . }}{{ end }}</p>
+      {{ if or .date .slides .video }}<p class="venue">{{ with .date }}<span>{{ time . | time.Format ":date_long" }}</span>{{ end }}{{ with .slides }} <a href="{{ . }}">{{ T "slides" }}</a>{{ end }}{{ with .video }} <a href="{{ . }}">{{ T "video" }}</a>{{ end }}</p>{{ end }}
+    </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}

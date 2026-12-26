@@ -1,0 +1,10 @@
+{{ define "main" }}
+<h1>{{ site.Title }}</h1>
+<aside class="profile">
+  {{ with resources.Get "images/portrait.png" }}{{ $img := .Fit "520x520 webp q82" }}
+  <img src="{{ $img.RelPermalink }}" width="260" height="260" alt="{{ site.Title }}">
+  {{ end }}
+  <p class="links">{{ range site.Params.links }}<a href="{{ .url }}">{{ .name }}</a> {{ end }}</p>
+</aside>
+{{ .Content }}
+{{ end }}

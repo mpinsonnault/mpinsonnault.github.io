@@ -1,0 +1,152 @@
+# Publications, communes aux pages française et anglaise.
+# Pour en ajouter une : copier un bloc, le coller au bon endroit et le modifier.
+# Garder les apostrophes simples autour du texte. Une apostrophe dans le texte se double : l''espace.
+# Champs facultatifs : venue, year, doi, arxiv, abstract. Les articles publiés sont groupés par « year ».
+
+# En préparation
+in_preparation: []
+# Prépublications
+preprints:
+  - title: 'Homotopy type of equivariant embeddings'
+    authors: ['Chakravarthy, P.', 'Chiang, R.', 'Kessler, L.', 'Pinsonnault, M.']
+    arxiv: '2611.17594'
+
+  - title: 'Embedding more than 8 symplectic balls in $\mathbb{C}\mathrm{P}^2$'
+    authors: ['Anjos, S.', 'Kędra, J.', 'Pinsonnault, M.']
+    arxiv: '2605.24161'
+
+# Articles publiés
+published:
+  - title: 'Embeddings of symplectic balls into the complex projective plane'
+    authors: ['Anjos, S.', 'Kędra, J.', 'Pinsonnault, M.']
+    venue: 'Advances in Mathematics 507 (2026), part A, Paper No. 111367'
+    year: 2026
+    doi: '10.1016/j.aim.2026.111367'
+    arxiv: '2307.00556'
+    abstract: 'We investigate spaces of symplectic embeddings of $n\leq 4$ balls into the complex projective plane. We prove that they are homotopy equivalent to explicitly described algebraic subspaces of the configuration spaces of $n$ points.'
+
+  - title: '$J$-tamed inflation via tame to compatible deformations'
+    authors: ['Chakravarthy, P.', 'Payette, J.', 'Pinsonnault, M.']
+    venue: 'Mathematische Annalen 393 (2025) no. 1, 39-70'
+    year: 2025
+    doi: '10.1007/s00208-025-03241-3'
+    arxiv: '2403.19110v2'
+    abstract: 'We give a complete and self-contained exposition of the $J$-tame inflation lemma: Given any tame almost complex structure $J$ on a symplectic 4-manifold $(M,\omega)$, and given any compact, embedded, $J$-holomorphic submanifold $Z$, it is always possible to construct a deformation of symplectic forms $\omega_t$ in classes $[\omega_t]=[\omega]+t\,\mathrm{PD}(Z)$, for $0\leq t < T$, where $T$ depends only on the self-intersection $Z\cdot Z$.'
+
+  - title: 'Centralizers of Hamiltonian circle actions on rational ruled surfaces'
+    authors: ['Chakravarthy, P. V.', 'Pinsonnault, M.']
+    venue: 'Memoirs of the American Mathematical Society 309 (2025), no. 1560, v+97'
+    year: 2025
+    doi: '10.1090/memo/1560'
+    arxiv: '2202.08255v4'
+    abstract: 'We compute the homotopy type of the group of equivariant symplectomorphisms of $S^2\times S^2$ and $\mathbf{CP}^2\sharp\overline{\mathbf{CP}^2}$ under Hamiltonian circle actions. We prove that the group of equivariant symplectomorphisms is homotopy equivalent to either a torus, or to the homotopy pushout of two tori, depending on whether the circle action extends to a single toric action or to exactly two non-equivalent toric actions.'
+
+  - title: 'Centralizers of Hamiltonian finite cyclic group actions on rational ruled surfaces'
+    authors: ['Chakravarthy, P. V.', 'Pinsonnault, M.']
+    venue: 'Transactions of the AMS 377 (2024), no. 11, 7945–7989'
+    year: 2023
+    doi: '10.1090/tran/9223'
+    arxiv: '2306.15046v2'
+    abstract: 'Let $(M,\omega)$ be either $S^2\times S^2$ or the non-trivial $S^2$-bundle over $S^2$ with any symplectic form. Suppose a finite cyclic group $\mathbb{Z}_n$ acts effectively through Hamiltonian diffeomorphisms. We investigate the homotopy type of the group $\mathrm{Symp}^{\mathbb{Z}_n}(M,\omega)$ of equivariant symplectomorphisms.'
+
+  - title: 'Stability of the symplectomorphism groups of rational surfaces'
+    authors: ['Anjos, S.', 'Li, J.', 'Li, T.-J.', 'Pinsonnault, M.']
+    venue: 'Mathematische Annalen 389 (2024), 85–119'
+    year: 2023
+    doi: '10.1007/s00208-023-02643-5'
+    arxiv: '1911.00961v3'
+    abstract: 'We apply Zhang''s almost Kähler Nakai–Moishezon theorem and Li–Zhang''s comparison of $J$-symplectic cones to establish a stability result for the symplectomorphism group of a rational 4-manifold $M$ with Euler number up to 12.'
+
+  - title: 'Loops in the fundamental group of $\mathrm{Symp}(\mathbf{CP}^2 \sharp 5\overline{\mathbf{CP}^2}, \omega)$ which are not represented by circle actions'
+    authors: ['Anjos, S.', 'Barata, M.', 'Pinsonnault, M.', 'Reis, A.']
+    venue: 'Canadian Journal of Mathematics 75 (2023), no. 4, 1226–1271'
+    year: 2023
+    doi: '10.4153/s0008414x22000323'
+    arxiv: '1910.02796'
+    abstract: 'We study generators of the fundamental group of $\mathrm{Symp}(\mathbf{CP}^2\sharp 5\overline{\mathbf{CP}^2}, \omega)$ for particular symplectic forms, and show that for some forms the set of all Hamiltonian circle actions generates a proper subgroup of $\pi_1(\mathrm{Symp}_h(\mathbf{CP}^2\sharp 5\overline{\mathbf{CP}^2}, \omega))$.'
+
+  - title: 'Symplectomorphism groups of non-compact manifolds, orbifold balls, and a space of Lagrangians'
+    authors: ['Hind, R.', 'Pinsonnault, M.', 'Wu, W.']
+    venue: 'Journal of Symplectic Geometry 14 (2016), no. 1, 203–226'
+    year: 2016
+    doi: '10.4310/JSG.2016.v14.n1.a8'
+    arxiv: '1305.7291v1'
+    abstract: 'We establish connections between contact isometry groups of certain contact manifolds and compactly supported symplectomorphism groups of their symplectizations. We also study a space of Lagrangian submanifolds and its relation to orbifold ball embeddings.'
+
+  - title: 'Counting toric actions on symplectic four-manifolds'
+    authors: ['Karshon, Y.', 'Kessler, L.', 'Pinsonnault, M.']
+    venue: 'C. R. Math. Acad. Sci. Soc. R. Can. 37 (2015), no. 1, 33–40'
+    year: 2014
+    arxiv: '1409.6061v1'
+    abstract: 'Given a symplectic manifold, we ask in how many inequivalent ways can a torus act on it. For two-dimensional torus actions on closed symplectic four-manifolds, we reduce the counting question to combinatorics by expressing the manifold as a symplectic blowup compatible with all torus actions simultaneously.'
+
+  - title: 'Semi-classical properties of Berezin-Toeplitz operators with $\mathcal{C}^k$-symbol'
+    authors: ['Barron, T.', 'Ma, X.', 'Marinescu, G.', 'Pinsonnault, M.']
+    venue: 'Journal of Mathematical Physics 55 (2014), no. 4, 042108'
+    year: 2014
+    doi: '10.1063/1.4870869'
+    arxiv: '1310.3571v2'
+    abstract: 'We obtain the semi-classical expansion of the kernels and traces of Toeplitz operators with $\mathcal{C}^k$-symbol on a symplectic manifold, and give a semi-classical estimate of the distance of a Toeplitz operator to the space of self-adjoint and multiplication operators.'
+
+  - title: 'The homotopy Lie algebra of symplectomorphism groups of 3-fold blow-ups of the projective plane'
+    authors: ['Anjos, S.', 'Pinsonnault, M.']
+    venue: 'Mathematische Zeitschrift 275 (2013), no. 1–2, 245–292'
+    year: 2012
+    doi: '10.1007/s00209-012-1134-5'
+    arxiv: '1201.5077'
+    abstract: 'We compute the rational homotopy Lie algebra of symplectomorphism groups of the 3-point blow-up of $\mathbf{CP}^2$ with an arbitrary symplectic form, and show that in some cases, depending on the sizes of the blow-ups, it is infinite-dimensional. We explain how the topology is generated by the toric structures one can put on the manifold.'
+
+  - title: 'Packing numbers of rational ruled four-manifolds'
+    authors: ['Buse, O.', 'Pinsonnault, M.']
+    venue: 'Journal of Symplectic Geometry 11 (2013), no. 2, 269–316'
+    year: 2011
+    doi: '10.4310/JSG.2013.v11.n2.a5'
+    arxiv: '1104.3362v1'
+    abstract: 'We completely solve the symplectic packing problem with equally sized balls for any rational ruled symplectic 4-manifold. We give explicit formulae for the packing numbers, the generalized Gromov widths, the stability numbers, and the corresponding obstructing exceptional classes.'
+
+  - title: 'The homotopy type of the space of symplectic balls in rational ruled 4-manifolds'
+    authors: ['Anjos, S.', 'Lalonde, F.', 'Pinsonnault, M.']
+    venue: 'Geometry & Topology 13 (2009), no. 2, 1177–1227'
+    year: 2008
+    doi: '10.2140/gt.2009.13.1177'
+    arxiv: '0807.1031v2'
+    abstract: 'We compute the rational homotopy type, the minimal model, and the cohomology with rational coefficients of the embedding space $\mathrm{Emb}_\omega(B^4(c), M)$ for a large ball of capacity $c \in [c_{\mathrm{crit}}, w_M)$. In particular, we show that it does not have the homotopy type of a finite CW-complex.'
+
+  - title: 'Maximal compact tori in the Hamiltonian groups of 4-dimensional symplectic manifolds'
+    authors: ['Pinsonnault, M.']
+    venue: 'Journal of Modern Dynamics 2 (2008), no. 3, 431–455'
+    year: 2006
+    doi: '10.3934/jmd.2008.2.431'
+    arxiv: 'math/0612565v1'
+    abstract: 'We prove that the group of Hamiltonian automorphisms of a symplectic 4-manifold contains only finitely many conjugacy classes of maximal compact tori with respect to the action of the full symplectomorphism group.'
+
+  - title: 'A compact symplectic four-manifold admits only finitely many inequivalent toric actions'
+    authors: ['Karshon, Y.', 'Kessler, L.', 'Pinsonnault, M.']
+    venue: 'Journal of Symplectic Geometry 5 (2007), no. 2, 139–166'
+    year: 2006
+    doi: '10.4310/jsg.2007.v5.n2.a1'
+    arxiv: 'math/0609043v2'
+    abstract: 'Let $(M,\omega)$ be a four-dimensional compact connected symplectic manifold. We prove that $(M,\omega)$ admits only finitely many inequivalent Hamiltonian effective 2-torus actions.'
+
+  - title: 'Symplectomorphism groups and embeddings of balls into rational ruled 4-manifolds'
+    authors: ['Pinsonnault, M.']
+    venue: 'Compositio Mathematica 144 (2008), no. 3, 787–810'
+    year: 2006
+    doi: '10.1112/S0010437X0700334X'
+    arxiv: 'math/0603310v2'
+    abstract: 'We study the homotopy type of $\mathrm{Symp}(\tilde{X}_\iota)$ for any rational ruled symplectic 4-manifold $X$ and any symplectic blow-up $\tilde{X}_\iota$. This allows us to compute the rational homotopy groups of the space $\mathrm{IEmb}(B_c, X)$ of unparametrized symplectic embeddings.'
+
+  - title: 'The topology of the space of symplectic balls in rational 4-manifolds'
+    authors: ['Lalonde, F.', 'Pinsonnault, M.']
+    venue: 'Duke Mathematical Journal 122 (2004), no. 2, 347–397'
+    year: 2004
+    doi: '10.1215/S0012-7094-04-12223-7'
+    arxiv: 'math/0207096v5'
+    abstract: 'We study the rational homotopy type of the space of symplectic embeddings of the standard ball $B^4(c)\subset\mathbb{R}^4$ into 4-dimensional rational symplectic manifolds $M_\mu = (S^2\times S^2, \mu\omega_0\oplus\omega_0)$ for $\mu\in[1,2]$. We show the rational homotopy type changes as $c$ crosses the critical parameter $c_{\mathrm{crit}} = \mu - 1$.'
+
+  - title: 'Groupes d''automorphismes et plongements symplectiques de boules dans les variétés rationnelles'
+    authors: ['Lalonde, F.', 'Pinsonnault, M.']
+    venue: 'C. R. Math. Acad. Sci. Paris 335 (2002), no. 11, 931–934'
+    year: 2002
+    doi: '10.1016/S1631-073X(02)02583-9'
+    abstract: 'Nous étudions l''espace $\mathrm{Pl}(c,\lambda)$ des plongements symplectiques de la boule fermée $B^4(c)\subset\mathbb{R}^4$ dans $(S^2\times S^2, (1+\lambda)\omega_{\mathrm{st}}\oplus\omega_{\mathrm{st}})$ et calculons ses groupes d''homotopie rationnelle.'

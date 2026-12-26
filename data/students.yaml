@@ -1,0 +1,83 @@
+# Étudiants, communs aux pages française et anglaise (affichés sur la page Enseignement).
+# Tant qu'une liste est vide ([]), son titre n'apparaît pas sur le site.
+# degree : PhD, MSc ou Summer (stage d'été). Champs facultatifs : url, start, end, topic_fr, topic_en,
+# cosupervised (mettre true pour une cosupervision), thesis (titre de la thèse, dans sa langue d'origine).
+#
+# Modèle à copier (remplacer [] par les blocs) :
+#   - name: 'Prénom Nom'
+#     degree: PhD
+#     start: 2025
+#     topic_fr: 'Sujet en français'
+#     topic_en: 'Topic in English'
+#     url: 'https://…'
+
+# Étudiants actuels
+current:
+  - name: 'Colin Poulton'
+    degree: MSc
+    start: 2025
+
+  - name: 'Sushrut Tadwalkar'
+    degree: MSc
+    start: 2026
+
+  - name: 'Shuze Zheng'
+    degree: PhD
+    start: 2026
+
+# Anciens étudiants
+former:
+  - name: 'Siyuan Yu'
+    degree: PhD
+    start: 2022
+    end: 2026
+    thesis: 'Symplectic embeddings of five balls into the complex projective plane'
+
+  - name: 'Mengxu Yuan'
+    degree: MSc
+    start: 2024
+    end: 2025
+
+  - name: 'Prakash Singh'
+    degree: PhD
+    start: 2018
+    end: 2024
+    thesis: 'Maximal torus in Hofer Geometry and Symplectic Embedding spaces'
+
+  - name: 'Pranav Chakravarthy'
+    degree: PhD
+    start: 2017
+    end: 2021
+    thesis: 'Centralizers of abelian Hamiltonian actions on rational ruled surfaces'
+    url: 'https://www.lancaster.ac.uk/sci-tech/about-us/people/pranav-vijay-chakravarthy'
+
+  - name: 'Logan Toll'
+    degree: MSc
+    start: 2020
+    end: 2021
+
+  - name: 'Martin VanHoof'
+    degree: PhD
+    end: 2013
+    thesis: 'Symplectomorphism Groups of Weighted Projective Spaces and Related Embedding Spaces'
+
+  - name: 'Seyed Mehdi Mousavi'
+    degree: PhD
+    end: 2012
+    thesis: 'A Convexity Theorem For Symplectomorphism Groups'
+
+# Premier cycle (stages d'été)
+undergraduate:
+  - name: 'Spencer Kelly'
+    degree: Summer
+    end: 2024
+    cosupervised: true
+
+  - name: 'Sina Babaei Zadeh'
+    degree: Summer
+    end: 2022
+
+  - name: 'Feiying Yang'
+    degree: Summer
+    end: 2021
+    cosupervised: true

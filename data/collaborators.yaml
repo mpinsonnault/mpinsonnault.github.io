@@ -1,0 +1,22 @@
+# Collaborateurs, communs aux pages française et anglaise (affichés en bas de la page Recherche).
+# Une ligne par personne, classées par nom de famille. Pour retirer une personne : supprimer sa ligne.
+# Champs facultatifs : place, url. Sans url, le nom s'affiche sans lien.
+# Liens et établissements vérifiés le 2026-12-26.
+- { name: 'Sílvia Anjos',        place: 'Instituto Superior Técnico, Lisboa',     url: 'https://www.math.tecnico.ulisboa.pt/~sanjos/' }
+- { name: 'Tatyana Barron',      place: 'University of Western Ontario',          url: 'https://www.math.uwo.ca/faculty/barron/barron.html' }
+- { name: 'Pedro Boavida de Brito', place: 'Instituto Superior Técnico, Lisboa',  url: 'https://math.tecnico.ulisboa.pt/professor?who=pbrito' }
+- { name: 'Joé Brendel',         place: 'ETH Zürich',                             url: 'https://brendel.lu' }
+- { name: 'Olguta Buse',         place: 'Indiana University Indianapolis',        url: 'https://science.indianapolis.iu.edu/people-directory/people/buse-olguta.html' }
+- { name: 'Pranav Chakravarthy', place: 'Lancaster University',                   url: 'https://www.lancaster.ac.uk/sci-tech/about-us/people/pranav-vijay-chakravarthy' }
+- { name: 'River Chiang',        place: 'National Cheng Kung University, Tainan', url: 'https://math.ncku.edu.tw/p/404-1221-271578.php?Lang=en' }
+- { name: 'Richard Hind',        place: 'University of Notre Dame',               url: 'https://academicweb.nd.edu/~rhind/' }
+- { name: 'Yael Karshon',        place: 'Tel Aviv University, University of Toronto', url: 'https://www.math.utoronto.ca/karshon' }
+- { name: 'Jarek Kędra',         place: 'University of Aberdeen',                 url: 'https://jarek-kedra.github.io/' }
+- { name: 'Liat Kessler',        place: 'University of Haifa',                    url: 'https://sites.google.com/view/liatkesslershomepage/home' }
+- { name: 'François Lalonde',    place: 'Université du Québec à Montréal',        url: 'https://math.uqam.ca/corps-professoral/professeurs/professeurs-associes/professeur/lalonde.francois.3/' }
+- { name: 'Jun Li',              place: 'California State University, Northridge', url: 'https://lijungeometry.github.io' }
+- { name: 'Tian-Jun Li',         place: 'University of Minnesota',                url: 'https://www-users.cse.umn.edu/~lixxx248' }
+- { name: 'Xiaonan Ma',          place: 'Nankai University, Tianjin',             url: 'https://my.nankai.edu.cn/xss/mxn_en/list.htm' }
+- { name: 'George Marinescu',    place: 'Universität zu Köln',                    url: 'https://www.mi.uni-koeln.de/~gmarines/Main1.html' }
+- { name: 'Jordan Payette',      place: 'ÉTS, Montréal' }
+- { name: 'Weiwei Wu',           place: 'Zhejiang University, Hangzhou',          url: 'https://weiweiwu-math.github.io/' }

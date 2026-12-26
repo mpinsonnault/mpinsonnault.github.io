@@ -1,0 +1,5 @@
+<ul class="people">
+  {{ range hugo.Data.collaborators }}
+  <li>{{ if .url }}<a href="{{ .url }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}{{ with .place }} <span>{{ . }}</span>{{ end }}</li>
+  {{ end }}
+</ul>
